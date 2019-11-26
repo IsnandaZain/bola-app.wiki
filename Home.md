@@ -1,0 +1,15 @@
+## Player
+- [get list player](player-get-list) *`get`* 
+- [get player](player-get-by-id) *`get`*
+
+## Team
+- [get list team](team-get-list) *`get`*
+- [get team](player-get-by-id) *`get`*
+
+## Search
+- [search team](search-team) *`get`*
+
+## Team Favorites
+- [get team favorite](teamfavorite-get-list) *`get`*
+- [delete team favorite](teamfavorite-delete) *`delete`*
+- [add team favorite](teamfavorite-add) *`post`*
