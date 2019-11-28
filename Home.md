@@ -1,4 +1,5 @@
 ## Player
+- [create player](player-create) *`post`*
 - [get list player](player-get-list) *`get`* 
 - [get player](player-get-by-id) *`get`*
 
