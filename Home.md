@@ -8,6 +8,7 @@
 
 ## Search
 - [search team](search-team) *`get`*
+- [search player](search-user) *`get`*
 
 ## Team Favorites
 - [get team favorite](teamfavorite-get-list) *`get`*
