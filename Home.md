@@ -4,6 +4,7 @@
 - [get player](player-get-by-id) *`get`*
 
 ## Team
+- [create team](team-create) *`post`*
 - [get list team](team-get-list) *`get`*
 - [get team](player-get-by-id) *`get`*
 
