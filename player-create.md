@@ -7,7 +7,13 @@
     POST
 
 ## form data
-
+- shortname : nama pendek (punggung) dari pemain
+- fullname : nama lengkap dari pemain
+- backnumber : nomor punggung dari pemain
+- team_id : id team dari pemain
+- height : tinggi dari pemain
+- weight : berat dari pemain
+- nation : kebangsaan pemain
 
 ## success response
 ```
