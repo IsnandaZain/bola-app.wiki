@@ -2,6 +2,7 @@
 - [create player](player-create) *`post`*
 - [get list player](player-get-list) *`get`* 
 - [get player](player-get-by-id) *`get`*
+- [update player](player-update) *`get`*
 
 ## Team
 - [create team](team-create) *`post`*
@@ -11,6 +12,7 @@
 ## Search
 - [search team](search-team) *`get`*
 - [search player](search-user) *`get`*
+- [search liga](search-liga) *`get`*
 
 ## Team Favorites
 - [get team favorite](teamfavorite-get-list) *`get`*
