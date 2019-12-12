@@ -2,7 +2,7 @@
 - [create player](player-create) *`post`*
 - [get list player](player-get-list) *`get`* 
 - [get player](player-get-by-id) *`get`*
-- [update player](player-update) *`get`*
+- [update player](player-update) *`POST`*
 
 ## Team
 - [create team](team-create) *`post`*
