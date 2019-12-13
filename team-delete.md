@@ -1,7 +1,7 @@
-# Delete player
+# Delete team
 
 ## endpoint
-    /player/delete/<int:player_id>
+    /team/delete/<int:team_id>
 
 ## method
    DELETE
@@ -10,6 +10,6 @@
 ```
 {
     status: 200,
-    message: "Berhasil menghapus pemain",
+    message: "Berhasil menghapus team",
 }
 ```
